@@ -1,30 +1,22 @@
 # DevOps & SRE Engineer Portfolio
 
-Responsive static portfolio website. Built with HTML, CSS and vanilla JavaScript; no build step is required.
+Public portfolio for Nseobong Etim, combining enterprise infrastructure, telecommunications and cybersecurity experience with hands-on DevOps/SRE projects.
+
+## Live website
+After the GitHub Pages workflow completes: https://nexlink-technologies-ltd.github.io/devops-sre-portfolio/
 
 ## Publish on GitHub Pages
-1. Replace `REPLACE_WITH_GITHUB_USERNAME`, `REPLACE_WITH_LINKEDIN` and `REPLACE_WITH_EMAIL` in `index.html`.
-2. Add actual source repository URLs, screenshots, diagrams and test evidence.
-3. Open **Settings → Pages** in GitHub and select **GitHub Actions** as the build and deployment source.
-4. The included workflow deploys the site from the `main` branch.
-5. Your published URL will be `https://nexlink-technologies-ltd.github.io/devops-sre-portfolio/` once Pages is enabled.
+The repository includes `.github/workflows/pages.yml`. The workflow attempts to enable GitHub Pages and deploy the static site from the `main` branch. If the organisation's policy prevents automatic enablement, open **Settings → Pages** and select **GitHub Actions** as the build and deployment source, then rerun the workflow.
 
-## Project structure
-```text
-index.html
-assets/styles.css
-assets/script.js
-projects/
-.github/workflows/pages.yml
-README.md
-```
+## Portfolio content
+- Professional profile and experience snapshot
+- Technical skills across AWS, Terraform, GitHub Actions, Docker, Kubernetes, GitOps, observability, networking and security
+- Five project write-ups and a link to the working Node.js CI/CD repository
+- SRE practices covering SLIs, SLOs, error budgets and incident response
+- Contact-redacted CV in Markdown
 
-## Publishing checklist
-- Replace all personal placeholders.
-- Link real project repositories and add architecture diagrams/screenshots.
-- Add test results, deployment evidence and concise lessons learned.
-- Do not publish credentials, tokens, kubeconfig files, private keys, Terraform state or confidential infrastructure details.
-- Distinguish lab projects from production experience.
-- Only publish reliability metrics supported by real telemetry and a stated measurement window.
+## Evidence and responsible claims
+The project descriptions distinguish hands-on labs from professional experience. Add architecture diagrams, screenshots, successful workflow runs, test output and deployment evidence as they become available. Do not claim production metrics without telemetry and a stated measurement window.
 
-Suggested headline: **DevOps & SRE Engineer | AWS | Terraform | Kubernetes | CI/CD | GitOps | Observability | DevSecOps**.
+## Security
+Never commit credentials, access tokens, kubeconfig files, private keys, Terraform state, personal phone numbers or confidential infrastructure details.
