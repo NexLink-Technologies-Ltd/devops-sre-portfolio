@@ -1,0 +1,11 @@
+.DS_Store
+.vscode/
+.idea/
+.env
+.env.*
+*.pem
+*.key
+*.tfstate
+*.tfstate.*
+.terraform/
+kubeconfig
